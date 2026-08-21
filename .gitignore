@@ -1,0 +1,56 @@
+# Built application files
+*.apk
+*.aab
+*.aar
+*.ap_
+
+# Files for the ART/Dalvik VM
+*.dex
+
+# Java class files
+*.class
+
+# Generated files
+bin/
+gen/
+out/
+/build
+/*/build
+.gradle/
+.kotlin/
+.externalNativeBuild
+.cxx/
+captures/
+
+# Gradle & Local configuration
+.gradle
+gradle-app.setting
+!gradle-wrapper.jar
+.gradletasknamecache
+local.properties
+
+# Secrets & Environment Variables
+.env
+.env.*
+!.env.example
+*.env
+
+# Keystore & Signing
+*.jks
+*.keystore
+*.key
+*.pem
+debug.keystore
+my-upload-key.jks
+
+# Google Services & Credentials
+google-services.json
+
+# IDE & Editor files
+*.iml
+.idea/
+.DS_Store
+*.swp
+*~
+Thumbs.db
+

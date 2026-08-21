@@ -1,0 +1,6 @@
+{
+  "name": "SentriAI",
+  "description": "AI-powered scam detection and risk analysis for suspicious messages, emails, and URLs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
